@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HTML Table</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: powderblue;
+            margin: 0;
+        }
+
+        nav {
+            background-color: #333;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        nav a:hover {
+            color: lightblue;
+        }
+
+        h2 {
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        table {
+            width: 80%;
+            border-collapse: collapse;
+            margin: 30px auto;
+            background-color: white;
+        }
+
+        th, td {
+            border: 1px solid lightslategray;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: lightslategray;
+            color: white;
+        }
+
+        caption {
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="list.html">List</a>
+        <a href="table.html">Table</a>
+        <a href="form.html">Form</a>
+    </nav>
+
+    <h2>Monthly Expenses</h2>
+
+    <table>
+
+        <caption>Budget vs Actual Spending</caption>
+
+        <thead>
+            <tr>
+                <th>Category</th>
+                <th>Budget</th>
+                <th>Actual</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>Groceries</td>
+                <td>RM100</td>
+                <td>RM260</td>
+            </tr>
+
+            <tr>
+                <td>Utilities</td>
+                <td>RM50</td>
+                <td>RM200</td>
+            </tr>
+        </tbody>
+
+    </table>
+
+</body>
+</html>
